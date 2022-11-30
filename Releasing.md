@@ -1,3 +1,11 @@
+# Prerequisites
+
+- [RubyGems](https://wiki.openstack.org/wiki/RubyGems)
+  - [github_changelog_generator](https://github.com/github-changelog-generator/github-changelog-generator) - try `gem --user install github_changelog_generator`
+- [The Rust toolchain](https://rustup.rs/)
+
+# Releasing
+
 Assuming you want to release the `1.0.0` version:
 
 1. Set the version in `Cargo.toml` and `macros/Cargo.toml`
