@@ -8,8 +8,8 @@
 
 Assuming you want to release the `1.0.0` version:
 
-1. Set the version in `Cargo.toml` and `macros/Cargo.toml`
-2. `github_changelog_generator --token YOUR_TOKEN_HERE -u CosmWasm -p cw-storage-plus --base CHANGELOG.md --future-release v1.0.0`
+1. `github_changelog_generator --token YOUR_TOKEN_HERE -u CosmWasm -p cw-storage-plus --base CHANGELOG.md --future-release v1.0.0`
+2. Set the version in `Cargo.toml` and `macros/Cargo.toml`
 3. Commit the changes.
 4. `(cd macros && cargo publish)`
 5. Wait a few seconds after the publishing completed
